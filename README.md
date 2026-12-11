@@ -33,7 +33,7 @@ To-Do-List-Application/
 4. Open the terminal.
 5. Run the following command:
 
-python todo.py
+py todo.py
 
 ## Concepts Used
 - Lists
