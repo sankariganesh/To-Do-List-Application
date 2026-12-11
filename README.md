@@ -23,7 +23,6 @@ This application helps users manage their daily tasks by adding,viewing and remo
 To-Do-List-Application/
 │
 ├── todo.py
-├── tasks.txt
 └── README.md
 
 ## How to Run
